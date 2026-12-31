@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VISHVA WATCH OUTLET — Kuala Lumpur Luxury Timepieces</title>
+  <meta name="description" content="Malaysia's distinguished gentlemen's luxury watch outlet. Shop authenticated Swiss & Japanese timepieces with DuitNow QR payment, insured nationwide delivery tracking, and instant watch valuation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================== Top Announcement Bar ======================== -->
+  <div class="announcement-bar no-print">
+    <div class="container announcement-inner">
+      <div><span class="gold-dot"></span>Complimentary Insured Malaysia Delivery on Orders Over RM 10,000 &nbsp;·&nbsp; Code: <strong class="mono" style="color:var(--gold-light)">VISHVA10</strong></div>
+      <div class="announcement-right">
+        <span>Kuala Lumpur Flagship</span>
+        <span>·</span>
+        <span>DuitNow QR Accepted</span>
+        <span>·</span>
+        <span class="mono">+60 12-884 7200</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== Header ======================== -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <button class="brand-mark" data-nav="home" aria-label="Vishva Watch Outlet Home">
+        <div class="brand-crest"><span>V</span></div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">VISHVA</span>
+          <span class="brand-sub">Watch Outlet · MY</span>
+        </div>
+      </button>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-btn active" data-nav="home">Home</button>
+        <button class="nav-btn" data-nav="catalog">Collection</button>
+        <button class="nav-btn" data-nav="checkout">QR Pay</button>
+        <button class="nav-btn" data-nav="sell">Sell Watch</button>
+        <button class="nav-btn" data-nav="tracking">Track Delivery</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" data-nav="tracking" title="Track Order">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span class="hide-xs">Track</span>
+        </button>
+        <button class="icon-btn" id="openBagBtn" aria-label="Open Shopping Bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span>Bag</span>
+          <span class="bag-badge" id="bagCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <button class="nav-btn active" data-nav="home">Home</button>
+      <button class="nav-btn" data-nav="catalog">View Watch Models</button>
+      <button class="nav-btn" data-nav="checkout">Buy &amp; DuitNow QR Pay</button>
+      <button class="nav-btn" data-nav="sell">Sell / Trade-In Watch</button>
+      <button class="nav-btn" data-nav="tracking">Delivery Tracking</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== HOME VIEW ======================== -->
+    <section class="view-section active" id="view-home">
+      <div class="hero">
+        <div class="hero-bg">
+          <img src="hero-watch.jpg" alt="Vishva Watch Outlet luxury mechanical chronograph" />
+        </div>
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-location">
+              <span>Bukit Bintang · Kuala Lumpur · Malaysia</span>
+            </div>
+            <h1 class="hero-title">
+              Timepieces of<br />
+              <em>Quiet Authority.</em>
+            </h1>
+            <p class="hero-sub">
+              Malaysia's premier gentlemen's outlet for authenticated mechanical timepieces. Acquire below retail with instant DuitNow QR settlement, armored Klang Valley dispatch, or consign your watch with same-day valuation.
+            </p>
+            <div class="hero-cta-row">
+              <button class="btn btn-gold" data-nav="catalog">
+                Explore Collection
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+              <button class="btn btn-outline" data-nav="sell">Sell Your Watch</button>
+            </div>
+            <div class="hero-trust-strip">
+              <div class="trust-stat">
+                <strong>24 MO</strong>
+                <span>Vishva KL Warranty</span>
+              </div>
+              <div class="trust-stat">
+                <strong>RM 0</strong>
+                <span>DuitNow QR Fee</span>
+              </div>
+              <div class="trust-stat">
+                <strong>16</strong>
+                <span>States Insured</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature Pillars -->
+      <div class="pillars-bar">
+        <div class="container">
+          <div class="pillars-grid">
+            <button class="pillar-item" data-nav="catalog">
+              <div class="pillar-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 01-2 1.82H9.83a2 2 0 01-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 019.83 1h4.35a2 2 0 012 1.82l.35 3.83"/></svg>
+              </div>
+              <div>
+                <h4>Watch Collection</h4>
+                <p>Curated divers, GMTs, dress pieces &amp; chronographs up to 30% off retail.</p>
+              </div>
+            </button>
+            <button class="pillar-item" data-nav="checkout">
+              <div class="pillar-icon duitnow-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              </div>
+              <div>
+                <h4>DuitNow QR Payment</h4>
+                <p>Instant MYR settlement via MAE, CIMB OCTO, TNG eWallet &amp; all MY banks.</p>
+              </div>
+            </button>
+            <button class="pillar-item" data-nav="tracking">
+              <div class="pillar-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <div>
+                <h4>Delivery Tracking</h4>
+                <p>Live armored Klang Valley, DHL, Pos Laju &amp; J&amp;T VIP Vault checkpoints.</p>
+              </div>
+            </button>
+            <button class="pillar-item" data-nav="sell">
+              <div class="pillar-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+              </div>
+              <div>
+                <h4>Sell &amp; Trade-In</h4>
+                <p>Instant RM valuation &amp; DuitNow bank payout or boutique consignment.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Models -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Signature Vault · Malaysia</span>
+              <h2 class="section-title">Featured Timepieces</h2>
+              <p class="section-desc">Each piece passes our 32-point Bukit Bintang authentication lab before earning its tamper-evident Vishva seal.</p>
+            </div>
+            <button class="btn btn-outline" data-nav="catalog">View All 12 Models</button>
+          </div>
+          <div class="watch-grid" id="featuredWatchGrid"></div>
+        </div>
+      </section>
+
+      <!-- Dual Spotlight: DuitNow QR & Sell Watch -->
+      <section class="section-pad" style="padding-top: 12px;">
+        <div class="container">
+          <div class="dual-promo">
+            <div class="promo-card qr-promo">
+              <div class="promo-card-content">
+                <span class="badge badge-duitnow" style="margin-bottom:14px;">Malaysia Instant Settlement</span>
+                <h3>Pay Seamless via DuitNow QR</h3>
+                <p>Zero card surcharge. Every order generates a unique dynamic EMVCo DuitNow QR locked to your exact Ringgit total and reference ID.</p>
+                <button class="btn btn-duitnow" data-nav="checkout">Open DuitNow QR Checkout</button>
+              </div>
+              <div class="mini-qr-frame">
+                <div id="homeMiniQR"></div>
+                <div class="mini-qr-label">DUITNOW QR</div>
+              </div>
+            </div>
+
+            <div class="promo-card">
+              <div class="promo-card-bg">
+                <img src="atelier-sell.jpg" alt="Vishva watch authentication desk" />
+              </div>
+              <div class="promo-card-content">
+                <span class="badge badge-gold" style="margin-bottom:14px;">Private Acquisition Desk</span>
+                <h3>Sell or Consign Your Watch</h3>
+                <p>Receive an instant RM estimate from our Kuala Lumpur horologists. Direct payout via DuitNow or local Malaysian bank transfer within 24 hours of inspection.</p>
+                <button class="btn btn-gold" data-nav="sell">Request Free Appraisal</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ======================== CATALOG VIEW ======================== -->
+    <section class="view-section" id="view-catalog">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Authenticated Stock · Ready in KL</span>
+          <h1 class="section-title">Watch Collection</h1>
+          <p class="section-desc">Explore unworn outlet pieces, certified pre-owned icons, and rare collector vaults. All prices listed in Malaysian Ringgit (MYR).</p>
+        </div>
+      </div>
+
+      <div class="container" style="padding-top: 8px; padding-bottom: 40px;">
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="categoryFilters">
+            <button class="pill-btn active" data-cat="All">All</button>
+            <button class="pill-btn" data-cat="Diver">Diver</button>
+            <button class="pill-btn" data-cat="Chronograph">Chronograph</button>
+            <button class="pill-btn" data-cat="GMT">GMT</button>
+            <button class="pill-btn" data-cat="Dress">Dress</button>
+            <button class="pill-btn" data-cat="Skeleton">Skeleton</button>
+            <button class="pill-btn" data-cat="Field">Field</button>
+          </div>
+          <div class="toolbar-controls">
+            <div class="search-wrap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" class="input" id="catalogSearch" placeholder="Search brand, model, ref..." />
+            </div>
+            <select class="select" id="conditionFilter" style="width:auto; min-width:170px;">
+              <option value="All">All Conditions</option>
+              <option value="Unworn Outlet">Unworn Outlet</option>
+              <option value="Certified Pre-Owned">Certified Pre-Owned</option>
+              <option value="Vault Rare">Vault Rare</option>
+            </select>
+            <select class="select" id="sortSelect" style="width:auto; min-width:168px;">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="savings">Biggest Savings %</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-count" id="catalogCount">Showing 12 Timepieces</div>
+        <div class="watch-grid" id="catalogWatchGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================== CHECKOUT / BUY & QR PAYMENT VIEW ======================== -->
+    <section class="view-section" id="view-checkout">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Secure Acquisition · Malaysia</span>
+          <h1 class="section-title">Buy &amp; DuitNow QR Payment</h1>
+          <p class="section-desc">Complete your insured Malaysian delivery details and settle instantly with our dynamic DuitNow QR gateway.</p>
+        </div>
+      </div>
+
+      <div class="container" style="padding-top: 32px; padding-bottom: 40px;">
+        <div class="step-indicator" id="checkoutSteps">
+          <div class="step-chip active" data-step="1"><span class="num">1</span> Delivery Details</div>
+          <div class="step-chip" data-step="2"><span class="num">2</span> DuitNow QR Payment</div>
+          <div class="step-chip" data-step="3"><span class="num">3</span> Confirmed &amp; Tracking</div>
+        </div>
+
+        <div id="checkoutContent"></div>
+      </div>
+    </section>
+
+    <!-- ======================== SELL WATCH VIEW ======================== -->
+    <section class="view-section" id="view-sell">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Acquisition Desk · Kuala Lumpur</span>
+          <h1 class="section-title">Sell Your Watch</h1>
+          <p class="section-desc">Turn your timepiece into immediate Ringgit liquidity, boutique consignment profit, or trade-in credit toward a Vishva outlet piece.</p>
+        </div>
+      </div>
+
+      <div class="container" style="padding-top: 32px; padding-bottom: 40px;">
+        <div class="sell-banner">
+          <img src="atelier-sell.jpg" alt="Vishva watchmaking appraisal table" />
+          <div class="sell-banner-content">
+            <span class="badge badge-gold" style="margin-bottom:12px;">Same-Day Malaysian Payout</span>
+            <h2 class="section-title" style="font-size:clamp(24px,3vw,34px); margin-bottom:10px;">Transparent Valuation. Zero Lowballing.</h2>
+            <p style="color:#d0d5df; font-size:14.5px;">Walk in at Starhill Gallery Annex, Bukit Bintang, or book an insured courier pickup anywhere across Peninsular Malaysia, Sabah, and Sarawak.</p>
+          </div>
+        </div>
+
+        <div class="checkout-layout">
+          <form class="panel" id="sellWatchForm">
+            <h3>1. Choose Selling Route</h3>
+            <div class="route-cards" id="sellRouteCards">
+              <button type="button" class="route-card active" data-route="direct">
+                <strong>Direct Sale</strong>
+                <span>Fastest cash-out via DuitNow / MY bank transfer within 24 hrs.</span>
+              </button>
+              <button type="button" class="route-card" data-route="consign">
+                <strong>Consignment</strong>
+                <span>Earn ~12% more. We photograph, list &amp; sell to our VIP list.</span>
+              </button>
+              <button type="button" class="route-card" data-route="tradein">
+                <strong>Trade-In Credit</strong>
+                <span>Bonus +6% value when upgrading to any Vishva Outlet model.</span>
+              </button>
+            </div>
+
+            <h3 style="margin-top:24px;">2. Timepiece Specifications</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sellBrand">Brand</label>
+                <select class="select" id="sellBrand" required></select>
+              </div>
+              <div class="form-group">
+                <label for="sellModel">Model Name</label>
+                <input class="input" id="sellModel" placeholder="e.g. Submariner Date, Speedmaster" required />
+              </div>
+              <div class="form-group">
+                <label for="sellRef">Reference Number (Optional)</label>
+                <input class="input mono" id="sellRef" placeholder="e.g. 126610LN" />
+              </div>
+              <div class="form-group">
+                <label for="sellYear">Year of Purchase</label>
+                <input class="input mono" id="sellYear" type="number" min="1960" max="2026" value="2022" required />
+              </div>
+              <div class="form-group">
+                <label for="sellCondition">Physical Condition</label>
+                <select class="select" id="sellCondition">
+                  <option value="unworn">Unworn / New Old Stock (Stickers Intact)</option>
+                  <option value="mint" selected>Mint (Minimal Hairline Marks)</option>
+                  <option value="good">Very Good (Light Daily Wear)</option>
+                  <option value="worn">Well-Worn / Needs Service</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sellMaterial">Case Material</label>
+                <select class="select" id="sellMaterial">
+                  <option value="steel">Stainless Steel</option>
+                  <option value="titanium">Titanium / Ceramic</option>
+                  <option value="twotone">Two-Tone (Steel &amp; Gold)</option>
+                  <option value="gold">Solid 18k Gold / Rose Gold</option>
+                  <option value="bronze">Bronze</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label>Box &amp; Documentation</label>
+                <div class="check-grid">
+                  <label class="check-tile"><input type="checkbox" id="hasBox" checked /> Original Box</label>
+                  <label class="check-tile"><input type="checkbox" id="hasPapers" checked /> Warranty Card / Papers</label>
+                  <label class="check-tile"><input type="checkbox" id="hasService" /> Service Records</label>
+                  <label class="check-tile"><input type="checkbox" id="hasLinks" checked /> Full Spare Links</label>
+                </div>
+              </div>
+              <div class="form-group full">
+                <label>Watch Photos (Up to 4 — Optional)</label>
+                <div class="upload-zone" id="sellUploadZone">
+                  <input type="file" id="sellPhotosInput" accept="image/*" multiple hidden />
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6" style="margin:0 auto 8px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <div style="font-size:13.5px; color:var(--text-primary); font-weight:500;">Click to upload dial, caseback, clasp &amp; card photos</div>
+                  <div style="font-size:12px; color:var(--text-muted); margin-top:4px;">JPG / PNG stored locally in preview</div>
+                </div>
+                <div class="preview-strip" id="sellPhotoPreview"></div>
+              </div>
+            </div>
+
+            <h3 style="margin-top:28px;">3. Malaysian Seller &amp; Payout Details</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sellerName">Full Name (As per NRIC)</label>
+                <input class="input" id="sellerName" placeholder="e.g. Ahmad Farhan" required />
+              </div>
+              <div class="form-group">
+                <label for="sellerPhone">WhatsApp / Mobile (+60)</label>
+                <input class="input mono" id="sellerPhone" placeholder="+60 12-345 6789" required />
+              </div>
+              <div class="form-group">
+                <label for="sellerState">State / Location</label>
+                <select class="select" id="sellerState"></select>
+              </div>
+              <div class="form-group">
+                <label for="sellerPayoutBank">Preferred Payout Channel</label>
+                <select class="select" id="sellerPayoutBank"></select>
+              </div>
+              <div class="form-group full">
+                <label for="sellerNotes">Additional Notes (Optional)</label>
+                <textarea class="textarea" id="sellerNotes" rows="3" placeholder="Mention recent service, scratches, urgency, or desired trade-in piece..."></textarea>
+              </div>
+            </div>
+
+            <div style="margin-top:24px;">
+              <button type="submit" class="btn btn-gold btn-block">Submit Appraisal Request</button>
+            </div>
+          </form>
+
+          <div>
+            <div class="estimate-box">
+              <span class="eyebrow" style="margin-bottom:6px;">Live Indication</span>
+              <h3 style="margin-bottom:4px;">Estimated RM Offer</h3>
+              <p style="font-size:12.5px; color:var(--text-secondary);">Preliminary market bracket subject to Bukit Bintang physical inspection.</p>
+              <div class="estimate-range" id="sellEstimateRange">RM 29,500 – RM 36,200</div>
+              <div class="badge badge-gold" id="sellRouteBadge">Direct Sale · DuitNow Payout</div>
+
+              <div class="estimate-breakdown" id="sellEstimateBreakdown"></div>
+
+              <div style="font-size:12px; color:var(--text-muted); border-top:1px solid var(--border-subtle); padding-top:14px; line-height:1.55;">
+                We buy genuine luxury watches with valid Malaysian NRIC verification. Free insured pickup across KL, Selangor, Penang, Johor Bahru, Kota Kinabalu &amp; Kuching.
+              </div>
+            </div>
+
+            <div class="panel" style="margin-top:20px;">
+              <h3 style="font-size:16px;">Your Submitted Appraisals</h3>
+              <div id="sellSubmissionsList" style="font-size:13px; color:var(--text-secondary);"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== DELIVERY TRACKING VIEW ======================== -->
+    <section class="view-section" id="view-tracking">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Insured Logistics · Malaysia</span>
+          <h1 class="section-title">Delivery Tracking</h1>
+          <p class="section-desc">Enter your Vishva tracking number to monitor real-time armored concierge, DHL, Pos Laju, or J&amp;T VIP Vault checkpoints across Malaysia.</p>
+        </div>
+      </div>
+
+      <div class="container" style="padding-top: 32px; padding-bottom: 40px;">
+        <form class="tracking-search-bar" id="trackingSearchForm">
+          <input class="input mono" id="trackingInput" placeholder="Enter Tracking ID (e.g. VWO-MY-884921)" />
+          <button type="submit" class="btn btn-gold">Track Shipment</button>
+        </form>
+
+        <div class="sample-chips" id="sampleTrackingChips"></div>
+
+        <div id="trackingResult"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== Footer ======================== -->
+  <footer class="site-footer no-print">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-mark" style="margin-bottom:16px;">
+            <div class="brand-crest"><span>V</span></div>
+            <div class="brand-text-wrap">
+              <span class="brand-name">VISHVA</span>
+              <span class="brand-sub">Watch Outlet · MY</span>
+            </div>
+          </div>
+          <p style="max-width:340px; line-height:1.65;">
+            Malaysia's refined destination for authenticated masculine timepieces. Every watch backed by our 24-month Bukit Bintang movement guarantee and tamper-sealed insured logistics.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul>
+            <li><button data-nav="home">Boutique Home</button></li>
+            <li><button data-nav="catalog">Watch Collection</button></li>
+            <li><button data-nav="checkout">Buy &amp; DuitNow QR</button></li>
+            <li><button data-nav="sell">Sell Your Watch</button></li>
+            <li><button data-nav="tracking">Delivery Tracking</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Malaysia Services</h5>
+          <ul>
+            <li><a href="javascript:void(0)" data-nav="checkout">DuitNow QR Instant Pay</a></li>
+            <li><a href="javascript:void(0)" data-nav="tracking">Klang Valley Armored</a></li>
+            <li><a href="javascript:void(0)" data-nav="tracking">DHL &amp; Pos Laju Insured</a></li>
+            <li><a href="javascript:void(0)" data-nav="sell">Consignment &amp; Trade-In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>KL Flagship Lounge</h5>
+          <p>Suite 6.08, Level 6, Starhill Gallery Annex<br />Jalan Bukit Bintang, 55100 Kuala Lumpur</p>
+          <p style="margin-top:10px;" class="mono">+60 12-884 7200</p>
+          <p>concierge@vishvawatch.my</p>
+          <p style="margin-top:8px; color:var(--gold-light); font-size:12px;">Daily · 10:00 AM – 10:00 PM MYT</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VISHVA WATCH OUTLET SDN. BHD. · SSM: 202401038819 (1584666-K)</span>
+        <span>Demo Application · Kuala Lumpur, Malaysia · Currency: MYR (RM)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== Watch Detail Modal ======================== -->
+  <div class="modal-backdrop" id="watchModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalWatchTitle">
+      <button class="modal-close" id="closeWatchModal" aria-label="Close details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="watchModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ======================== Shopping Bag Drawer ======================== -->
+  <div class="drawer-backdrop" id="bagBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Your Bag</h3>
+      <button class="icon-btn" id="closeBagBtn" style="padding:0 10px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="bagItemsBody"></div>
+    <div class="drawer-foot" id="bagFoot"></div>
+  </aside>
+
+  <!-- ======================== Toasts ======================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="qr.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
